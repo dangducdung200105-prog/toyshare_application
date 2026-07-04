@@ -1,0 +1,397 @@
+{
+  "navigation": [
+    {
+      "id": 1,
+      "title": "Discover",
+      "link": "/discover"
+    },
+    {
+      "id": 2,
+      "title": "Categories",
+      "link": "/categories"
+    },
+    {
+      "id": 3,
+      "title": "Community",
+      "link": "/community"
+    },
+    {
+      "id": 4,
+      "title": "About",
+      "link": "/about"
+    }
+  ],
+
+  "banners": [
+    {
+      "id": 1,
+      "title": "Share Toys. Build Memories.",
+      "subtitle": "Discover amazing toys shared by families in your community.",
+      "buttonText": "Browse Toys",
+      "buttonLink": "/discover",
+      "image": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?q=80&w=2070"
+    }
+  ],
+
+  "categories": [
+    {
+      "id": 1,
+      "name": "Building Toys",
+      "slug": "building-toys",
+      "icon": "blocks"
+    },
+    {
+      "id": 2,
+      "name": "Plush Toys",
+      "slug": "plush-toys",
+      "icon": "teddy-bear"
+    },
+    {
+      "id": 3,
+      "name": "Educational",
+      "slug": "educational",
+      "icon": "book"
+    },
+    {
+      "id": 4,
+      "name": "Vehicles",
+      "slug": "vehicles",
+      "icon": "car"
+    },
+    {
+      "id": 5,
+      "name": "Outdoor",
+      "slug": "outdoor",
+      "icon": "ball"
+    },
+    {
+      "id": 6,
+      "name": "Puzzles",
+      "slug": "puzzles",
+      "icon": "puzzle"
+    }
+  ],
+
+  "collections": [
+    {
+      "id": 1,
+      "title": "Educational Toys",
+      "description": "Learning through fun and creativity.",
+      "image": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=1200"
+    },
+    {
+      "id": 2,
+      "title": "Soft Plush Friends",
+      "description": "Comfortable companions for every child.",
+      "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?q=80&w=1200"
+    },
+    {
+      "id": 3,
+      "title": "Outdoor Adventures",
+      "description": "Encourage active play and exploration.",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=1200"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Emma Wilson",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+
+      "email": "emma@example.com",
+      "phone": "0901234567",
+
+      "address": "District 1, Ho Chi Minh City",
+
+      "joinedAt": "2026-01-10",
+
+      "rating": 4.9,
+      "shareCount": 18,
+      "borrowCount": 42,
+
+      "bio": "Mom of two who enjoys sharing educational toys with local families.",
+
+      "isVerified": true
+    },
+    {
+      "id": 2,
+      "name": "Lucas Brown",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+
+      "email": "lucas@example.com",
+      "phone": "0909876543",
+
+      "address": "District 7, Ho Chi Minh City",
+
+      "joinedAt": "2026-02-05",
+
+      "rating": 4.8,
+      "shareCount": 13,
+      "borrowCount": 31,
+
+      "bio": "Father of one. Passionate about wooden toys and outdoor activities.",
+
+      "isVerified": true
+    },
+    {
+      "id": 3,
+      "name": "Sophia Lee",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+
+      "email": "sophia@example.com",
+      "phone": "0906668888",
+
+      "address": "Thu Duc City, Ho Chi Minh City",
+
+      "joinedAt": "2026-03-15",
+
+      "rating": 5.0,
+      "shareCount": 25,
+      "borrowCount": 58,
+
+      "bio": "Teacher who loves STEM toys and believes every toy deserves a second adventure.",
+
+      "isVerified": true
+    }
+  ],
+
+  "toys": [
+    {
+      "id": 1,
+      "name": "LEGO City Fire Station",
+      "description": "Complete LEGO fire station with vehicles and firefighters. Perfect for imaginative play and teamwork building.",
+      "categoryId": 1,
+      "ownerId": 1,
+
+      "condition": "excellent",
+      "status": "available",
+
+      "ageRange": "6-10",
+      "location": "District 1",
+
+      "views": 231,
+      "favorites": 35,
+
+      "rating": 4.8,
+      "borrowCount": 12,
+      "isFeatured": true,
+
+      "createdAt": "2026-06-01",
+
+      "borrowOptions": [7, 14, 30],
+
+      "pickupMethods": ["pickup", "delivery"],
+
+      "images": [
+        "https://images.unsplash.com/photo-1587654780291-39c9404d746b?q=80&w=1200",
+        "https://images.unsplash.com/photo-1518331647614-7a1f04cd34cf?q=80&w=1200"
+      ]
+    },
+
+    {
+      "id": 2,
+      "name": "Wooden Train Set",
+      "description": "Classic wooden railway with bridges and stations. Safe and eco-friendly materials for children.",
+      "categoryId": 4,
+      "ownerId": 2,
+
+      "condition": "good",
+      "status": "borrowed",
+
+      "ageRange": "3-7",
+      "location": "District 7",
+
+      "views": 154,
+      "favorites": 22,
+
+      "rating": 4.5,
+      "borrowCount": 8,
+      "isFeatured": false,
+
+      "createdAt": "2026-05-20",
+
+      "borrowOptions": [7, 14],
+
+      "pickupMethods": ["pickup"],
+
+      "images": [
+        "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?q=80&w=1200"
+      ]
+    },
+
+    {
+      "id": 3,
+      "name": "Teddy Bear",
+      "description": "Soft plush teddy bear for toddlers. Very safe and washable material.",
+      "categoryId": 2,
+      "ownerId": 3,
+
+      "condition": "excellent",
+      "status": "available",
+
+      "ageRange": "1-5",
+      "location": "Thu Duc",
+
+      "views": 97,
+      "favorites": 12,
+
+      "rating": 4.9,
+      "borrowCount": 5,
+      "isFeatured": true,
+
+      "createdAt": "2026-06-15",
+
+      "borrowOptions": [7],
+
+      "pickupMethods": ["pickup", "delivery"],
+
+      "images": [
+        "https://images.unsplash.com/photo-1545558014-8692077e9b5c?q=80&w=1200"
+      ]
+    },
+
+    {
+      "id": 4,
+      "name": "Alphabet Puzzle",
+      "description": "Wooden alphabet learning puzzle for early education and cognitive development.",
+      "categoryId": 6,
+      "ownerId": 2,
+
+      "condition": "very_good",
+      "status": "available",
+
+      "ageRange": "3-6",
+      "location": "District 7",
+
+      "views": 112,
+      "favorites": 17,
+
+      "rating": 4.6,
+      "borrowCount": 6,
+      "isFeatured": false,
+
+      "createdAt": "2026-06-18",
+
+      "borrowOptions": [7, 14],
+
+      "pickupMethods": ["pickup"],
+
+      "images": [
+        "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?q=80&w=1200"
+      ]
+    },
+
+    {
+      "id": 5,
+      "name": "Kids Basketball Set",
+      "description": "Adjustable indoor basketball hoop for kids. Great for physical development and fun.",
+      "categoryId": 5,
+      "ownerId": 1,
+
+      "condition": "good",
+      "status": "available",
+
+      "ageRange": "5-10",
+      "location": "District 1",
+
+      "views": 140,
+      "favorites": 26,
+
+      "rating": 4.7,
+      "borrowCount": 9,
+      "isFeatured": false,
+
+      "createdAt": "2026-06-21",
+
+      "borrowOptions": [7, 14, 30],
+
+      "pickupMethods": ["pickup", "delivery"],
+
+      "images": [
+        "https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200"
+      ]
+    },
+
+    {
+      "id": 6,
+      "name": "Science Experiment Kit",
+      "description": "Educational STEM toy with safe experiments to help children learn science through play.",
+      "categoryId": 3,
+      "ownerId": 3,
+
+      "condition": "excellent",
+      "status": "available",
+
+      "ageRange": "8-12",
+      "location": "Thu Duc",
+
+      "views": 201,
+      "favorites": 41,
+
+      "rating": 4.9,
+      "borrowCount": 15,
+      "isFeatured": true,
+
+      "createdAt": "2026-06-25",
+
+      "borrowOptions": [7, 14, 30],
+
+      "pickupMethods": ["pickup", "delivery"],
+
+      "images": [
+        "https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=1200"
+      ]
+    }
+  ],
+  "borrowRequests": [
+    {
+      "id": 1,
+      "toyId": 2,
+      "borrowerId": 1,
+      "status": "approved",
+      "borrowDate": "2026-06-20",
+      "expectedReturnDate": "2026-07-05",
+      "actualReturnDate": null
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "content": "ToyShare helped our family discover amazing toys without spending money every month."
+    },
+    {
+      "id": 2,
+      "name": "Daniel Smith",
+      "avatar": "https://i.pravatar.cc/150?img=8",
+      "content": "A wonderful community where parents can exchange toys and reduce waste."
+    }
+  ],
+
+  "statistics": {
+    "sharedToys": 1268,
+    "families": 843,
+    "successfulBorrows": 3472,
+    "cities": 12
+  },
+  "reviews": [
+    {
+      "id": 1,
+      "toyId": 1,
+      "user": "David",
+      "rating": 5,
+      "comment": "The toy was clean and complete. My son loved it!",
+      "date": "2026-06-28"
+    },
+    {
+      "id": 2,
+      "toyId": 1,
+      "user": "Anna",
+      "rating": 4,
+      "comment": "Owner was very friendly and pickup was easy.",
+      "date": "2026-06-15"
+    }
+  ]
+}

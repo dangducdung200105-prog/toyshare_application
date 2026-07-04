@@ -1,0 +1,384 @@
+{
+  "announcement": "Free Shipping for US orders $75+",
+  "hero": {
+    "eyebrow": "INTRODUCING",
+    "title": "Suction Spinner Ball",
+    "cta": "SHOP NEW ARRIVAL",
+    "image": "https://images.unsplash.com/photo-1607006483224-9eb01709ad5e?auto=format&fit=crop&w=1500&q=85"
+  },
+  "categories": [
+    {
+      "name": "Play"
+    },
+    {
+      "name": "Feeding"
+    },
+    {
+      "name": "Bath & Care"
+    },
+    {
+      "name": "Bedding"
+    },
+    {
+      "name": "Pacifiers"
+    },
+    {
+      "name": "Nursery"
+    },
+    {
+      "name": "On the Go"
+    },
+    {
+      "name": "Wear"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Mini Toddler Bike",
+      "category": "Play",
+      "price": "59.99",
+      "badge": "New",
+      "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Shifting Sand",
+          "hex": "#d5c6b2"
+        },
+        {
+          "name": "Blush",
+          "hex": "#ddb7ac"
+        },
+        {
+          "name": "Sage",
+          "hex": "#9faa8e"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Suction Spinner Ball",
+      "category": "Play",
+      "price": "16.99",
+      "badge": "New",
+      "image": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Dried Thyme",
+          "hex": "#7f806d"
+        },
+        {
+          "name": "Petal",
+          "hex": "#eac2ba"
+        },
+        {
+          "name": "Powder Blue",
+          "hex": "#b8cad6"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Silicone Sensory Toy",
+      "category": "Play",
+      "price": "12.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Rocket",
+          "hex": "#c66f5f"
+        },
+        {
+          "name": "Petal",
+          "hex": "#f0c4b9"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Kaleidoscopes",
+      "category": "Play",
+      "price": "12.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1618842676088-c4d48a6a7c9d?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Floral Combo",
+          "hex": "#efb8b1"
+        },
+        {
+          "name": "Circus",
+          "hex": "#dcb460"
+        },
+        {
+          "name": "Space",
+          "hex": "#8fa3b0"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Silicone Baby Bib",
+      "category": "Feeding",
+      "price": "13.99",
+      "badge": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1609788063095-d71bf3c1f01f?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Stars",
+          "hex": "#f4eee3"
+        },
+        {
+          "name": "Whales",
+          "hex": "#93aebc"
+        },
+        {
+          "name": "Dinosaurs",
+          "hex": "#94a886"
+        },
+        {
+          "name": "Bows",
+          "hex": "#d49b9b"
+        },
+        {
+          "name": "Bees",
+          "hex": "#d8b561"
+        },
+        {
+          "name": "Fog",
+          "hex": "#c4c4be"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Silicone Suction Plate",
+      "category": "Feeding",
+      "price": "16.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1546015720-b8b30df5aa27?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Cambridge Blue",
+          "hex": "#9bb2bd"
+        },
+        {
+          "name": "Powder Blue",
+          "hex": "#c8d8e2"
+        },
+        {
+          "name": "Soft Lilac",
+          "hex": "#c8b9d6"
+        },
+        {
+          "name": "Blush",
+          "hex": "#e1b0a7"
+        },
+        {
+          "name": "Daffodil",
+          "hex": "#e9cc6a"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Snack Cup",
+      "category": "Feeding",
+      "price": "14.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Vanilla Confetti",
+          "hex": "#efe2c7"
+        },
+        {
+          "name": "Lilac Flowers",
+          "hex": "#c4b5d2"
+        },
+        {
+          "name": "Retro Cars",
+          "hex": "#c4715d"
+        },
+        {
+          "name": "Natural",
+          "hex": "#d2c1ab"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Silicone Suction Bowl",
+      "category": "Feeding",
+      "price": "14.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#f0eadf"
+        },
+        {
+          "name": "Daffodil",
+          "hex": "#e6ca64"
+        },
+        {
+          "name": "Blush",
+          "hex": "#dba79e"
+        },
+        {
+          "name": "Soft Lilac",
+          "hex": "#cabbd4"
+        },
+        {
+          "name": "Cambridge Blue",
+          "hex": "#9eb8c4"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Bath Rinse Cup",
+      "category": "Bath & Care",
+      "price": "15.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1584473457493-17c4c24290c6?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Shifting Sand",
+          "hex": "#d6c2aa"
+        },
+        {
+          "name": "Blush",
+          "hex": "#dda99d"
+        },
+        {
+          "name": "Soft Lilac",
+          "hex": "#c5b2d0"
+        },
+        {
+          "name": "Sage",
+          "hex": "#9eaa91"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Extra Soft Muslin Crib Sheet",
+      "category": "Bedding",
+      "price": "29.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Fog",
+          "hex": "#c5c5bd"
+        },
+        {
+          "name": "Rainbows",
+          "hex": "#d6a586"
+        },
+        {
+          "name": "Pastel Blooms",
+          "hex": "#deb5b4"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "FRIGG Daisy Pacifier 2-Pack",
+      "category": "Pacifiers",
+      "price": "14.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Blush Cream",
+          "hex": "#d6a49a"
+        },
+        {
+          "name": "Willow",
+          "hex": "#adb397"
+        },
+        {
+          "name": "Aurora",
+          "hex": "#d4c8b9"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Diaper Caddy",
+      "category": "Nursery",
+      "price": "24.99",
+      "badge": "",
+      "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=85",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#eee4d2"
+        },
+        {
+          "name": "Tradewinds",
+          "hex": "#718b90"
+        },
+        {
+          "name": "Roman Green",
+          "hex": "#8d987d"
+        }
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "eyebrow": "Bubbly bath moments",
+      "title": "Thoughtful bath essentials for real-life routines",
+      "description": "Soft colors, simple silhouettes and practical details inspired by Mushie's calm family lifestyle.",
+      "cta": "SHOP BATH & CARE",
+      "image": "https://images.unsplash.com/photo-1504151932400-72d4384f04b3?auto=format&fit=crop&w=1500&q=85"
+    },
+    {
+      "eyebrow": "Fresh for play",
+      "title": "Little toys made for curious hands",
+      "description": "A gentle edit of playful pieces for babies, toddlers and the rooms they grow in.",
+      "cta": "SHOP PLAY",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "eyebrow": "Soft nursery",
+      "title": "Layered textures for everyday comfort",
+      "description": "Neutral bedding, useful storage and quiet patterns for a peaceful nursery.",
+      "cta": "SHOP NURSERY",
+      "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85"
+    }
+  ],
+  "press": [
+    {
+      "text": "Beautiful essentials that make parenthood feel calmer and more considered.",
+      "source": "THE EVERYMOM"
+    },
+    {
+      "text": "A polished edit of baby goods with soft color stories and practical details.",
+      "source": "BABYLIST"
+    },
+    {
+      "text": "Minimal, useful and easy to love from the first day home.",
+      "source": "DOMINO"
+    }
+  ],
+  "links": [
+    {
+      "title": "Shop",
+      "items": ["What's New", "Best Sellers", "Feeding", "Play", "Bath & Care"]
+    },
+    {
+      "title": "About",
+      "items": ["About Us", "Community", "Wholesale", "Careers", "Contact"]
+    },
+    {
+      "title": "Help",
+      "items": ["Shipping", "Returns", "FAQ", "Gift Cards", "Account"]
+    }
+  ]
+}
